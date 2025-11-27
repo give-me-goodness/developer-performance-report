@@ -25,13 +25,13 @@
 
 Чтобы добавить новый отчёт:
 
-1. Создайте класс отчёта в каталоге <span style="background-color: #474747ff">reports/</span>, унаследованный от <span style="background-color: #474747ff">BaseReport</span>.
+1. Создайте класс отчёта в каталоге **reports/**, унаследованный от **BaseReport**.
 
-2. Реализуйте методы <span style="background-color: #474747ff">calculate_report()</span> и <span style="background-color: #474747ff">table()</span>.
+2. Реализуйте методы **calculate_report()** и **table()**.
 
-3. Зарегистрируйте отчёт в constants.py, добавив его в словарь <span style="background-color: #474747ff">AVAILABLE_REPORTS</span>.
+3. Зарегистрируйте отчёт в constants.py, добавив его в словарь **AVAILABLE_REPORTS**.
 
-После этого отчёт автоматически станет доступен в CLI через аргумент <span style="background-color: #474747ff">--report</span>.
+После этого отчёт автоматически станет доступен в CLI через аргумент **--report**.
 
 
 ### Скриншот запуска скрпита:
